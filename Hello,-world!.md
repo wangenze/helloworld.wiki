@@ -1,2 +1,2 @@
-# Hello, world
+# Introduction
 This is a learning project.
